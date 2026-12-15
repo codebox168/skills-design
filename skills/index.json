@@ -1,0 +1,168 @@
+{
+  "skills": [
+    {
+      "name": "animate",
+      "version": "6041ec7c39cb",
+      "files": [
+        "SKILL.md",
+        "RECIPES.md"
+      ]
+    },
+    {
+      "name": "animate-expo",
+      "version": "5d595b559b72",
+      "files": [
+        "SKILL.md",
+        "RECIPES.md"
+      ]
+    },
+    {
+      "name": "animation-performance",
+      "version": "7290b9ceb12c",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "animation-vocabulary",
+      "version": "6c2de7f4126c",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "apple-design",
+      "version": "e44c120897bb",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "ask-emil",
+      "version": "b7d0ea22d897",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "ask-sonner",
+      "version": "e4e44d563003",
+      "files": [
+        "SKILL.md",
+        "API.md"
+      ]
+    },
+    {
+      "name": "break-ui",
+      "version": "fc7bfab7c083",
+      "files": [
+        "SKILL.md",
+        "CATALOG.md"
+      ]
+    },
+    {
+      "name": "choreograph",
+      "version": "07232d9b9b10",
+      "files": [
+        "SKILL.md",
+        "RECIPES.md"
+      ]
+    },
+    {
+      "name": "emil-design-eng",
+      "version": "43248a294020",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "find-animation-opportunities",
+      "version": "8162dda54b3d",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "fix-layout-shift",
+      "version": "b937b40b61c9",
+      "files": [
+        "SKILL.md",
+        "CATALOG.md"
+      ]
+    },
+    {
+      "name": "gestures",
+      "version": "d42c1d54c56a",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "improve-animations",
+      "version": "73f42cee3df4",
+      "files": [
+        "SKILL.md",
+        "AUDIT.md",
+        "PLAN-TEMPLATE.md"
+      ]
+    },
+    {
+      "name": "interrupt-ui",
+      "version": "44ec56ecd8f0",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "learn-taste",
+      "version": "89bb40bb2f62",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "mobile-native",
+      "version": "9d8d07aaacf5",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "pick-ui-library",
+      "version": "0ceb444bb5b3",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "prototype",
+      "version": "82dc6b9dd4f9",
+      "files": [
+        "SKILL.md",
+        "PICKER.md"
+      ]
+    },
+    {
+      "name": "remove-animations",
+      "version": "2d5be5df7b13",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "review-animations",
+      "version": "6a54582e52a2",
+      "files": [
+        "SKILL.md",
+        "STANDARDS.md"
+      ]
+    },
+    {
+      "name": "write-swift",
+      "version": "eb0c81687cdb",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}

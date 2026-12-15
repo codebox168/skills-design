@@ -4,8 +4,6 @@
 
 # Skills For Designers and Engineers
 
-[![skills.sh](https://skills.sh/b/emilkowalski/skills)](https://skills.sh/emilkowalski/skills)
-
 For designers and engineers to help them build better user interfaces.
 
 Knowing whether you made a right choice when it comes to animations, or design in general, is hard. These skills aim to help you get to those right decisions faster.
@@ -22,18 +20,46 @@ You can stay up to date with my skills here:
 
 ## Install
 
+This is an [OpenCode](https://opencode.ai/docs/skills/) V2 port of [emilkowalski/skills](https://github.com/emilkowalski/skills). Pick one:
+
+**1. HTTP catalog (recommended).** Add the catalog to your global `~/.config/opencode/opencode.jsonc`, or a project `opencode.jsonc`:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": ["https://raw.githubusercontent.com/codebox168/skills-design/main/skills/"],
+}
+```
+
+OpenCode downloads every skill listed in [`skills/index.json`](skills/index.json) and refreshes it when a skill's `version` changes. Config changes apply live, no restart needed.
+
+**2. Local clone.**
+
 ```bash
-npx skills@latest add emilkowalski/skills
+git clone https://github.com/codebox168/skills-design.git ~/skills-design
 ```
 
-Or, in Claude Code, install it as a plugin:
-
-```
-/plugin marketplace add emilkowalski/skills
-/plugin install emil@emilkowalski
+```jsonc
+{ "skills": ["~/skills-design/skills"] }
 ```
 
-Plugin skills are namespaced, so you call them as `/emil:animate`, `/emil:review-animations`, and so on. Claude still picks them up on its own when your request matches.
+**3. Copy.** Copy any `skills/<id>/` folder into `.opencode/skills/` (project) or `~/.config/opencode/skills/` (global).
+
+OpenCode advertises each skill to the model, which loads it when your request matches the description. To load one yourself, mention it by ID: `@animate`, `@review-animations`, and so on. A few skills (`review-animations`, `learn-taste`, `ask-emil`, `pick-ui-library`, `prototype`) set `disable-model-invocation: true`, so the model won't pick them on its own. Mention them with `@` to use them.
+
+### Maintaining the catalog
+
+After adding or editing a skill, regenerate the catalog and commit it:
+
+```bash
+node scripts/build-catalog.mjs
+```
+
+CI runs `node scripts/build-catalog.mjs --check` and fails when `skills/index.json` is stale.
+
+### Credit
+
+All skill content is by [Emil Kowalski](https://emilkowal.ski), MIT licensed. The "docs for this skill" links at the bottom of each skill, and the per-skill pages below, point to his [aiforui.dev](https://aiforui.dev/skills).
 
 Every skill page at [aiforui.dev/skills](https://aiforui.dev/skills) shows when to use the skill, an example of the result, and prompts to try.
 

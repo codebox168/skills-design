@@ -22,7 +22,7 @@ It does one thing: write rules. It never changes component code, and it never ad
 
 ### Phase 1: Collect corrections
 
-Read the current conversation from the first turn. If the user names earlier sessions and you can read their transcripts (Claude Code stores them as JSONL under `~/.claude/projects/<project>/`), read those too.
+Read the current conversation from the first turn. If the user names earlier sessions, read their transcripts too. In OpenCode, `opencode session list --format json` finds them and `opencode session export <session-id> --sanitize` prints one as JSON.
 
 Explicit corrections are the minority. Look for all five signals:
 
@@ -48,7 +48,7 @@ Walk every correction through this tree:
 Would a fresh agent building a DIFFERENT component in this repo make the same mistake?
 ├── No (a one-off: this campaign's color, this page's layout) → Skipped
 └── Yes
-    ├── Does an existing rule cover it? Check DESIGN.md, CLAUDE.md / AGENTS.md, project skills.
+    ├── Does an existing rule cover it? Check DESIGN.md, AGENTS.md, project skills.
     │   ├── Yes, and it says the same thing → The rule failed. Rewrite it stricter
     │   │   (a number, a token, "never") instead of adding a duplicate.
     │   ├── Yes, and it contradicts → Conflict. Show both; the user picks.
@@ -96,7 +96,7 @@ Check candidate?
 
 Create DESIGN.md or the section if it's missing.
 
-**Make sure it gets read.** A DESIGN.md that no agent loads changes nothing. If neither CLAUDE.md nor AGENTS.md points to it, propose adding this line to whichever one the project uses: `Before building or changing UI, read DESIGN.md.`
+**Make sure it gets read.** A DESIGN.md that no agent loads changes nothing. If AGENTS.md (or the `instructions` list in `opencode.json`) doesn't point to it, propose adding this line to AGENTS.md: `Before building or changing UI, read DESIGN.md.`
 
 Entry format:
 
@@ -151,10 +151,10 @@ If the session had no taste corrections, say so in one line. That's a good resul
 
 | Invocation | Behavior |
 | --- | --- |
-| `/learn-taste` | Current session, full workflow, stop at the report |
-| `/learn-taste <sessions>` | Also read the named or most recent N session transcripts |
+| `@learn-taste` | Current session, full workflow, stop at the report |
+| `@learn-taste <sessions>` | Also read the named or most recent N session transcripts |
 | `write all` / `write 1, 3` | Write the approved items from the last report |
-| `/learn-taste prune` | Read DESIGN.md and propose merges for duplicates, fixes for contradictions, and stricter wording for vague rules. Same propose-then-stop rule |
+| `@learn-taste prune` | Read DESIGN.md and propose merges for duplicates, fixes for contradictions, and stricter wording for vague rules. Same propose-then-stop rule |
 
 ---
 
