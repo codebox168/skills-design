@@ -1,0 +1,22 @@
+{
+  "name": "opencode-emil-skills",
+  "version": "1.0.0",
+  "description": "Emil Kowalski's skills for designers and engineers, packaged as an OpenCode V2 plugin.",
+  "license": "MIT",
+  "type": "module",
+  "repository": "github:codebox168/skills-design",
+  "exports": {
+    ".": "./plugin/index.ts"
+  },
+  "files": [
+    "plugin",
+    "skills"
+  ],
+  "scripts": {
+    "catalog": "node scripts/build-catalog.mjs",
+    "catalog:check": "node scripts/build-catalog.mjs --check"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  }
+}

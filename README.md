@@ -22,7 +22,28 @@ You can stay up to date with my skills here:
 
 This is an [OpenCode](https://opencode.ai/docs/skills/) V2 port of [emilkowalski/skills](https://github.com/emilkowalski/skills). Pick one:
 
-**1. HTTP catalog (recommended).** Add the catalog to your global `~/.config/opencode/opencode.jsonc`, or a project `opencode.jsonc`:
+**0. Plugin (skills plus slash commands).** One line, installed from git:
+
+```bash
+opencode plugin add github:codebox168/skills-design
+```
+
+or in `opencode.jsonc`: `{ "plugins": ["github:codebox168/skills-design"] }`. The plugin registers all 22 skills and one slash command per skill, so `/animate a dropdown menu` attaches the `animate` skill to your request, the same as `@animate`. Options:
+
+```jsonc
+{
+  "plugins": [
+    {
+      "package": "github:codebox168/skills-design",
+      "options": { "commands": true, "commandPrefix": "" }, // e.g. "emil-" gives /emil-animate
+    },
+  ],
+}
+```
+
+Don't combine the plugin with options 1 to 3 below. They register the same skill IDs.
+
+**1. HTTP catalog (skills only, no code).** Add the catalog to your global `~/.config/opencode/opencode.jsonc`, or a project `opencode.jsonc`:
 
 ```jsonc
 {
